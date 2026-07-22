@@ -31,6 +31,7 @@ sales-analysis-dashboard/
 │
 ├── 📂 dashboard/
 │   └── Sales_Analysis_Dashboard.pbix            # Power BI report file
+|   └── Sales_Analysis_Dashboard.pdf             # Power BI Dashboard Easy View
 │
 ├── 📂 report/
 │   └── Sales_Analysis_Report_Vaibhavi_Hambire.docx  # Full project documentation
